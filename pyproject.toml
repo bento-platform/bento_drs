@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "chord-drs"
-version = "0.23.0"
+version = "0.23.1"
 description = "An implementation of a data repository system (as per GA4GH's specs) for the Bento platform."
 authors = [
     "David Lougheed <david.lougheed@mail.mcgill.ca>",
@@ -16,34 +16,34 @@ include = [
 
 [tool.poetry.dependencies]
 python = "^3.12"
-bento-lib = {version = "^18.2.0", extras = ["fastapi"]}
-alembic = "^1.16.0"
-sqlalchemy = {version = "~2.1.9", extras = ["asyncio"]}
-aiosqlite = ">=0.21,<1"
+bento-lib = {version = "^18.5.0", extras = ["fastapi"]}
+alembic = "^1.20.1"
+sqlalchemy = {version = "~2.1.10", extras = ["asyncio"]}
+aiosqlite = ">=0.22.1,<1"
 greenlet = ">=3.0"  # required by async SQLAlchemy; SQLAlchemy's own marker skips arm64 (Apple Silicon)
 python-multipart = ">=0.0.34,<0.0.35"
-werkzeug = "~3.1.4"  # secure_filename
-orjson = "^3.11.5"
-pydantic = "^2.14.1"
-fastapi = "^0.163.0"
+werkzeug = "~3.1.9"  # secure_filename
+orjson = "^3.13.0"
+pydantic = "^2.14.4"
+fastapi = "^0.168.1"
 aiobotocore = "^3.10.0"
-aiofiles = ">=24.1.0,<26"
+aiofiles = ">=25.1.0,<26"
 
 [tool.poetry.group.dev.dependencies]
-coverage = "^7.11.0"
-moto = {version = "^5.1.15", extras = ["server"]}
+coverage = "^7.18.0"
+moto = {version = "^5.2.7", extras = ["server"]}
 pytest = "^7.4.4"  # 8.x not supported by pytest-lazy-fixture
 pytest-asyncio = "~0.23.8"  # last version supporting pytest 7.x
-pytest-cov = "^7.0.0"
+pytest-cov = "^7.1.0"
 pytest-dotenv = "^0.5.2"
-responses = "^0.26.0"
-tox = "^4.33.0"
-debugpy = "^1.8.19"
+responses = "^0.26.3"
+tox = "^4.69.1"
+debugpy = "^1.8.22"
 pytest-lazy-fixture = "^0.6.3"
-mypy = "~2.4.0"
-httpx2 = "^2.13.1"
-ruff = "^0.17.5"
-types-aiofiles = "^25.1.0.20260518"
+mypy = "~2.4.1"
+httpx2 = "^2.18.1"
+ruff = "^0.17.7"
+types-aiofiles = "^25.1.0.20261107"
 types-aiobotocore = {version = "^3.10.0", extras = ["s3"]}
 
 [tool.poetry.scripts]
